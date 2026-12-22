@@ -28,7 +28,7 @@ export const PROFILE = {
 
   /** Short bio used for SEO description + JSON-LD. */
   summary:
-    'Information Science & Engineering undergraduate at NIE Mysuru building full-stack and AI-powered applications — Flask, MERN, MySQL/MongoDB. Interested in AI/ML and data science.',
+    'Final-year Information Science & Engineering student at NIE Mysuru (graduating 2027) who builds and deploys full-stack and AI-powered web apps using React, Node.js, Flask, MongoDB/MySQL and the Gemini API.',
 }
 
 /** The billboards along the road (About beat). Short, punchy — they're read at speed. */
@@ -44,15 +44,15 @@ export const BILLBOARDS: Billboard[] = [
   { kicker: 'EDUCATION', title: 'NIE MYSURU', line: 'The National Institute of Engineering', color: 'cyan' },
   { kicker: 'CLASS OF', title: "ISE '27", line: 'B.E. Information Science & Engineering', color: 'magenta' },
   { kicker: 'EXPERIENCE', title: 'SAASKART', line: 'Associate Full Stack Developer · Jul–Aug 2025', color: 'violet' },
-  { kicker: 'LEADERSHIP', title: 'GEEKSFORGEEKS', line: 'Campus Mantri (Campus Ambassador) · 2026', color: 'cyan' },
-  { kicker: 'COMPETITIVE', title: 'GOLDMAN SACHS', line: 'India Hackathon · C++ competitive programming', color: 'magenta' },
+  { kicker: 'LEADERSHIP', title: 'GEEKSFORGEEKS', line: 'Campus Ambassador · Jan–Jul 2026', color: 'cyan' },
+  { kicker: 'CERTIFIED', title: 'GOOGLE CLOUD', line: '8 Skill Badges · Kubernetes · BigQuery · Cloud Run', color: 'magenta' },
   { kicker: 'NEXT EXIT', title: 'AI · ML · DATA', line: 'Aiming for graduate studies in Germany', color: 'acid' },
 ]
 
 /**
  * Skills HUD. Tiers, never fake percentages:
  *   3 = Daily driver · 2 = Comfortable · 1 = Exploring
- * ⚠️ Inferred from your repos — adjust tiers / items to taste.
+ * Items follow the resume's Technical Skills; tiers are a judgement call — adjust to taste.
  */
 export type Tier = 1 | 2 | 3
 export const TIER_LABEL: Record<Tier, string> = { 3: 'Daily driver', 2: 'Comfortable', 1: 'Exploring' }
@@ -65,14 +65,25 @@ export interface SkillGroup {
 
 export const SKILLS: SkillGroup[] = [
   {
+    id: 'languages',
+    label: 'Languages',
+    items: [
+      { name: 'Python', tier: 3 },
+      { name: 'JavaScript', tier: 3 },
+      { name: 'TypeScript', tier: 2 },
+      { name: 'SQL', tier: 3 },
+      { name: 'Java', tier: 2 },
+      { name: 'C', tier: 2 },
+    ],
+  },
+  {
     id: 'frontend',
     label: 'Frontend',
     items: [
       { name: 'React', tier: 3 },
-      { name: 'JavaScript', tier: 3 },
-      { name: 'TypeScript', tier: 2 },
       { name: 'Tailwind CSS', tier: 3 },
       { name: 'HTML / CSS', tier: 3 },
+      { name: 'Next.js', tier: 1 },
     ],
   },
   {
@@ -80,49 +91,41 @@ export const SKILLS: SkillGroup[] = [
     label: 'Backend',
     items: [
       { name: 'Node.js / Express', tier: 3 },
-      { name: 'Flask', tier: 2 },
       { name: 'REST APIs', tier: 3 },
-      { name: 'Auth & RBAC', tier: 2 },
+      { name: 'Flask', tier: 2 },
+      { name: 'Socket.io', tier: 2 },
+      { name: 'JWT / OAuth', tier: 2 },
     ],
   },
   {
     id: 'data',
     label: 'Databases',
     items: [
-      { name: 'MySQL', tier: 3 },
       { name: 'MongoDB', tier: 3 },
-      { name: 'SQL', tier: 3 },
+      { name: 'MySQL', tier: 3 },
+      { name: 'Firebase Firestore', tier: 1 },
     ],
   },
   {
     id: 'ml',
-    label: 'ML · Data',
+    label: 'AI · Data',
     items: [
-      { name: 'Python', tier: 3 },
-      { name: 'pandas / NumPy', tier: 2 },
+      { name: 'Gemini API', tier: 2 },
       { name: 'scikit-learn', tier: 2 },
+      { name: 'pandas / NumPy', tier: 2 },
       { name: 'Streamlit', tier: 2 },
-      { name: 'Gemini API', tier: 1 },
+      { name: 'Plotly', tier: 2 },
     ],
   },
   {
-    id: 'dsa',
-    label: 'DSA · Languages',
-    items: [
-      { name: 'C++ (competitive)', tier: 3 },
-      { name: 'Data structures & algorithms', tier: 3 },
-      { name: 'Java', tier: 2 },
-      { name: 'C', tier: 2 },
-    ],
-  },
-  {
-    id: 'quality',
-    label: 'Testing · Tools',
+    id: 'tools',
+    label: 'Cloud · Tools',
     items: [
       { name: 'Git & GitHub', tier: 3 },
-      { name: 'Software testing & QA', tier: 2 },
-      { name: 'UML & design patterns', tier: 2 },
-      { name: 'Linux basics', tier: 1 },
+      { name: 'Vercel', tier: 2 },
+      { name: 'pytest', tier: 2 },
+      { name: 'Google Cloud', tier: 1 },
+      { name: 'Linux', tier: 1 },
     ],
   },
 ]

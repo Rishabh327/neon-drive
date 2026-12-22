@@ -62,7 +62,12 @@ function drawBillboard(b: Billboard) {
     g.shadowBlur = 0
 
     g.fillStyle = '#c9cde6'
-    g.font = `500 38px ${FONT.sans}`
+    let lineSize = 38
+    g.font = `500 ${lineSize}px ${FONT.sans}`
+    while (g.measureText(b.line).width > w - 164 && lineSize > 24) {
+      lineSize -= 2
+      g.font = `500 ${lineSize}px ${FONT.sans}`
+    }
     g.fillText(b.line, 82, h - 86)
   }
 }
