@@ -1,14 +1,70 @@
 {
-  "fetchedAt": "2026-12-22T10:16:47.321Z",
+  "fetchedAt": "2026-12-23T10:04:57.630Z",
   "user": {
     "login": "Rishabh327",
     "name": "Rishabh Jalori",
     "avatar": "https://avatars.githubusercontent.com/u/115366218?v=4",
     "url": "https://github.com/Rishabh327",
-    "publicRepos": 23,
+    "publicRepos": 24,
     "followers": 1
   },
   "repos": [
+    {
+      "name": "subsecond",
+      "description": "A sub-second, fully pipelined computer-use agent: perception, listening, inference and execution run concurrently. Benchmarked against the traditional sequential loop.",
+      "url": "https://github.com/Rishabh327/subsecond",
+      "homepage": null,
+      "language": "HTML",
+      "languages": [
+        {
+          "name": "HTML",
+          "share": 0.8703
+        },
+        {
+          "name": "Python",
+          "share": 0.1297
+        }
+      ],
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "pushedAt": "2026-12-22T19:29:54Z",
+      "createdAt": "2026-12-22T19:29:32Z"
+    },
+    {
+      "name": "neon-drive",
+      "description": "My portfolio: a scroll-driven 3D drive through a rain-soaked neon city (three.js, React Three Fiber, custom GLSL), powered by live GitHub data.",
+      "url": "https://github.com/Rishabh327/neon-drive",
+      "homepage": "https://rishabh-jalori.vercel.app",
+      "language": "TypeScript",
+      "languages": [
+        {
+          "name": "TypeScript",
+          "share": 0.8288
+        },
+        {
+          "name": "GLSL",
+          "share": 0.0769
+        },
+        {
+          "name": "CSS",
+          "share": 0.049
+        },
+        {
+          "name": "JavaScript",
+          "share": 0.032
+        },
+        {
+          "name": "HTML",
+          "share": 0.0133
+        }
+      ],
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "pushedAt": "2026-12-22T17:01:25Z",
+      "createdAt": "2026-11-08T05:59:04Z"
+    },
     {
       "name": "tokentrim",
       "description": "Free LLM API cost optimizer: cheaper models, caching, batch and routing savings across 6 providers",
@@ -34,40 +90,6 @@
       "topics": [],
       "pushedAt": "2026-12-21T11:17:13Z",
       "createdAt": "2026-12-21T11:03:42Z"
-    },
-    {
-      "name": "neon-drive",
-      "description": "My portfolio: a scroll-driven 3D drive through a rain-soaked neon city (three.js, React Three Fiber, custom GLSL), powered by live GitHub data.",
-      "url": "https://github.com/Rishabh327/neon-drive",
-      "homepage": "https://rishabh-jalori.vercel.app",
-      "language": "TypeScript",
-      "languages": [
-        {
-          "name": "TypeScript",
-          "share": 0.8285
-        },
-        {
-          "name": "GLSL",
-          "share": 0.0771
-        },
-        {
-          "name": "CSS",
-          "share": 0.0491
-        },
-        {
-          "name": "JavaScript",
-          "share": 0.0321
-        },
-        {
-          "name": "HTML",
-          "share": 0.0132
-        }
-      ],
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "pushedAt": "2026-12-21T10:38:26Z",
-      "createdAt": "2026-11-08T05:59:04Z"
     },
     {
       "name": "ev-regen-twin",
@@ -504,7 +526,7 @@
     }
   ],
   "contributions": {
-    "total": 85,
+    "total": 90,
     "days": [
       {
         "date": "2025-12-21",
@@ -1972,7 +1994,11 @@
       },
       {
         "date": "2026-12-22",
-        "level": 0
+        "level": 2
+      },
+      {
+        "date": "2026-12-23",
+        "level": 2
       }
     ]
   }
