@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T10:26:00.485Z",
+  "fetchedAt": "2026-12-25T10:37:12.449Z",
   "user": {
     "login": "Rishabh327",
     "name": "Rishabh Jalori",
@@ -9,28 +9,6 @@
     "followers": 1
   },
   "repos": [
-    {
-      "name": "subsecond",
-      "description": "A sub-second, fully pipelined computer-use agent: perception, listening, inference and execution run concurrently. Benchmarked against the traditional sequential loop.",
-      "url": "https://github.com/Rishabh327/subsecond",
-      "homepage": null,
-      "language": "HTML",
-      "languages": [
-        {
-          "name": "HTML",
-          "share": 0.859
-        },
-        {
-          "name": "Python",
-          "share": 0.141
-        }
-      ],
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "pushedAt": "2026-12-23T10:36:17Z",
-      "createdAt": "2026-12-22T19:29:32Z"
-    },
     {
       "name": "neon-drive",
       "description": "My portfolio: a scroll-driven 3D drive through a rain-soaked neon city (three.js, React Three Fiber, custom GLSL), powered by live GitHub data.",
@@ -62,8 +40,30 @@
       "stars": 0,
       "forks": 0,
       "topics": [],
-      "pushedAt": "2026-12-23T10:04:58Z",
+      "pushedAt": "2026-12-24T10:26:02Z",
       "createdAt": "2026-11-08T05:59:04Z"
+    },
+    {
+      "name": "subsecond",
+      "description": "A sub-second, fully pipelined computer-use agent: perception, listening, inference and execution run concurrently. Benchmarked against the traditional sequential loop.",
+      "url": "https://github.com/Rishabh327/subsecond",
+      "homepage": null,
+      "language": "HTML",
+      "languages": [
+        {
+          "name": "HTML",
+          "share": 0.859
+        },
+        {
+          "name": "Python",
+          "share": 0.141
+        }
+      ],
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "pushedAt": "2026-12-23T10:36:17Z",
+      "createdAt": "2026-12-22T19:29:32Z"
     },
     {
       "name": "tokentrim",
@@ -2002,6 +2002,10 @@
       },
       {
         "date": "2026-12-24",
+        "level": 0
+      },
+      {
+        "date": "2026-12-25",
         "level": 0
       }
     ]
